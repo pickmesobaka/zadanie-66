@@ -1,0 +1,32 @@
+{
+    "name": "your-username/chocolate-factory",
+    "description": "A chocolate factory library for creating snacks",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "ChocolateFactory\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ChocolateFactory\\Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.0",
+        "squizlabs/php_codesniffer": "^3.0"
+    },
+    "scripts": {
+        "check-code": [
+            "vendor/bin/phpstan analyse",
+            "vendor/bin/phpcs --standard=PSR12 src/"
+        ],
+        "fix-code": [
+            "vendor/bin/phpcbf --standard=PSR12 src/"
+        ]
+    }
+}
