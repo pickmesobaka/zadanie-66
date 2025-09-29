@@ -1,6 +1,6 @@
 {
-    "name": "your-username/chocolate-factory",
-    "description": "A chocolate factory library for creating snacks",
+    "name": "tanya/chocolate-factory",
+    "description": "Chocolate factory library for creating snacks",
     "type": "library",
     "license": "MIT",
     "autoload": {
